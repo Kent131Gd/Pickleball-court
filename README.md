@@ -1,14 +1,12 @@
-# 3D Model Showcase
+import open3d as o3d
 
-* *[View Interactive 3D Model in Browser](https://github.io)*
-* *[Inspect Raw 3D Mesh on GitHub](tickleballs.stl)*
+# Load tickleballs with textures and materials
+model = o3d.io.read_triangle_model("tickleballs.glb")
 
-## Run Locally with Python
-1. Install dependencies:
-   
-   pip install -r requirements.txt
-   
-2. Run the showcase:
-   
-   python showcase.py
-   
+# Open the viewer with balanced studio lighting
+o3d.visualization.draw(
+    model,
+    bg_color=(0.1, 0.1, 0.1, 1.0),
+    show_skybox=False,
+    ibl_intensity=15000
+)
