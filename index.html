@@ -2,17 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tickleballs 3D Showcase</title>
   <style>
     body { margin: 0; background: #1a1a1a; }
-    model-viewer { width: 100vw; height: 100vh; }
+    model-viewer { display: block; width: 100vw; height: 100vh; }
   </style>
-  <script>
-    const s = document.createElement('script');
-    s.type = 'module';
-    s.src = 'https://' + 'https://googleapis.com';
-    document.head.appendChild(s);
-  </script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 </head>
 <body>
   <model-viewer 
